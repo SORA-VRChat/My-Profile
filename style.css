@@ -353,7 +353,7 @@ main {
 
 .slider-frame {
   width: 100%;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 1 / 1;
   border-radius: 16px;
   overflow: hidden;
   border: 1px solid var(--border);
@@ -361,7 +361,7 @@ main {
 }
 
 .slider-frame.portrait {
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 1 / 1;
 }
 
 .slider-frame img {
@@ -531,19 +531,20 @@ footer {
     width: 100%;
   }
 }
+
 /* 全アバター共通のメイン名スタイル */
 .item-body .avatar-name {
   display: flex;
   align-items: baseline;
-  font-weight: bold; /* 全体の太字指定 */
+  font-weight: bold;
 }
 
 /* 全アバター共通のサブ名（-英語名-）スタイル */
 .item-body .avatar-sub-name {
-  margin-left: 1em;      /* 一文字分の空白（そのまま） */
-  font-size: 0.75em;     /* 少し小さめの文字サイズ（そのまま） */
-  font-weight: bold;     /* 「フレア」と同じ太さにする */
-  color: #6b7280;        /* ※文字色も「フレア」と全く同じ黒系にしたい場合は、この1行を削除してください */
+  margin-left: 1em;
+  font-size: 0.75em;
+  font-weight: bold;
+  color: #6b7280;
 }
 
 /* 詳細ページ全体の2カラムレイアウト */
@@ -560,11 +561,11 @@ footer {
   align-items: start;
 }
 
-/* 左側：縦長メイン画像枠 */
+/* 左側：メイン画像枠（1:1正方形） */
 .main-image-box {
   position: relative;
   width: 100%;
-  aspect-ratio: 3 / 4; /* 縦長比率（より細長くしたい場合は 9 / 16 に変更可能） */
+  aspect-ratio: 1 / 1;
   background: #f1f5f9;
   border-radius: 14px;
   overflow: hidden;
@@ -576,7 +577,7 @@ footer {
 .main-image-box img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* 枠いっぱいに綺麗にトリミング（全体を見せたい場合は contain に変更） */
+  object-fit: cover;
 }
 
 /* 左右切り替え丸ボタン */
@@ -604,14 +605,14 @@ footer {
 /* サムネイル一覧（5枚が横1列に綺麗に収まる設定） */
 .thumb-list {
   display: grid;
-  grid-template-columns: repeat(5, 1fr); /* 5等分で均等配置 */
+  grid-template-columns: repeat(5, 1fr);
   gap: 0.6rem;
   margin-top: 0.9rem;
 }
 
 .thumb {
   width: 100%;
-  aspect-ratio: 3 / 4; /* サムネイルも縦長に揃える */
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 8px;
   border: 2px solid transparent;
@@ -686,6 +687,7 @@ footer {
     padding: 1.5rem;
   }
 }
+
 /* 情報ボックス（お迎え日・Shop名） */
 .info-box {
   background: #f8fafc;
@@ -699,7 +701,7 @@ footer {
   align-items: center;
   font-size: 0.9rem;
   padding: 0.65rem 0;
-  border-bottom: 1px dashed #e2e8f0; /* 2行の間の区切り線 */
+  border-bottom: 1px dashed #e2e8f0;
 }
 
 .info-row:first-child {
@@ -717,7 +719,7 @@ footer {
 }
 
 .info-value {
-  color: #64748b; /* お迎え日の文字色 */
+  color: #64748b;
 }
 
 .booth-link {
@@ -725,6 +727,7 @@ footer {
   text-decoration: underline;
   font-weight: 500;
 }
+
 /* =========================================
    YouTubeページ専用スタイル
    ========================================= */
@@ -739,7 +742,7 @@ footer {
   width: 100%;
   max-width: 920px;
   height: auto;
-  border-radius: 24px; /* 角を少し丸くする */
+  border-radius: 24px;
   box-shadow: var(--shadow);
   display: block;
   margin: 0 auto;
@@ -764,7 +767,6 @@ footer {
   justify-content: space-between;
   min-height: 210px;
   padding: 2rem 3.2rem 2.2rem;
-  /* 外枠の画像パス */
   background-image: url("assets/youtube-frame.png");
   background-size: 100% 100%;
   background-repeat: no-repeat;
@@ -781,20 +783,19 @@ footer {
   font-size: 1.45rem;
   font-weight: 700;
   color: var(--text-main);
-  margin-top: 0.8rem;    /* ← ここを増やすと下に下がります（例：0.5rem〜1.5rem） */
+  margin-top: 0.8rem;
   margin-bottom: 0.8rem;
-  padding-left: 0.4rem;  /* ← 左枠との間隔を少し空けたい場合 */
+  padding-left: 0.4rem;
   padding-right: 1rem;
 }
 
 /* 右下のメモ帳エリア（背景画像を使用） */
 .yt-card-memo {
-  align-self: flex-end; /* 右下に配置 */
+  align-self: flex-end;
   width: 56%;
   max-width: 440px;
   min-height: 96px;
   padding: 1.1rem 1.8rem 1.1rem 1.4rem;
-  /* メモ帳の画像パス */
   background-image: url("assets/youtube-memo.png");
   background-size: 100% 100%;
   background-repeat: no-repeat;
