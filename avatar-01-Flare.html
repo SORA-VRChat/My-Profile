@@ -13,17 +13,18 @@
       <a href="index.html">Top</a>
       <a href="events.html">Events</a>
       <a href="avatars.html" class="active">Avatars</a>
+      <a href="youtube.html">YouTube</a>
     </nav>
   </header>
 
   <main>
     <div class="detail-container">
-      <!-- 左側：縦長画像ギャラリー（5枚対応） -->
+      <!-- 左側：画像ギャラリー（5枚対応・1:1正方形） -->
       <div class="detail-gallery">
         <div class="main-image-box">
-          <button class="slide-btn prev" onclick="changeSlide(-1)">&#8249;</button>
+          <button type="button" class="slide-btn prev" onclick="changeSlide(-1)">&#8249;</button>
           <img id="main-photo" src="assets/avatar01-1.png" alt="フレア 写真1">
-          <button class="slide-btn next" onclick="changeSlide(1)">&#8250;</button>
+          <button type="button" class="slide-btn next" onclick="changeSlide(1)">&#8250;</button>
         </div>
         <div class="thumb-list">
           <img src="assets/avatar01-1.png" alt="写真1" class="thumb active" onclick="selectPhoto(0)">
@@ -45,33 +46,40 @@
         <!-- アバター説明文 -->
         <p class="detail-description">
           初めてお迎えしたアバター。魂の形はフレアちゃん。<br>
-         “てんしのふれあい”というメイド喫茶イベントでもアバター使用している。<br>
+          “てんしのふれあい”というメイド喫茶イベントでもアバター使用している。<br>
           お友達に描いてもらったVRChatやXアカウントのアイコンもフレアちゃん。
         </p>
 
-<!-- お迎え日・Shop名・所属イベントボックス -->
-<div class="info-box">
-  <div class="info-row">
-    <span class="info-label">お迎え日</span>
-    <span class="info-value">2024/10/09</span>
-  </div>
-  <div class="info-row">
-    <span class="info-label">Shop名</span>
-    <span class="info-value">
-      <a href="https://booth.pm/ja/items/4768506" target="_blank" rel="noopener noreferrer" class="booth-link">
-        Elychiffon ↗
-      </a>
-    </span>
-  </div>
-  <div class="info-row">
-    <span class="info-label">所属イベント</span>
-    <span class="info-value">
-      <a href="event-01-tennhure.html" class="booth-link">
-        てんしのふれあい
-      </a>
-    </span>
-  </div>
-</div>
+        <!-- お迎え日・Shop名・所属イベントボックス -->
+        <div class="info-box">
+          <div class="info-row">
+            <span class="info-label">お迎え日</span>
+            <span class="info-value">2024/10/09</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Shop名</span>
+            <span class="info-value">
+              <a href="https://booth.pm/ja/items/4768506" target="_blank" rel="noopener noreferrer" class="booth-link">
+                Elychiffon ↗
+              </a>
+            </span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">所属イベント</span>
+            <span class="info-value">
+              <a href="event-01-tennhure.html" class="booth-link">
+                てんしのふれあい
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="back-area">
+      <a href="avatars.html" class="back-link">← アバター一覧へ戻る</a>
+    </div>
+  </main>
 
   <footer>
     <p>&copy; 2026 SORA PORTAL</p>
